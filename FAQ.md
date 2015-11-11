@@ -6,7 +6,7 @@ It is indeed. [Heim](https://github.com/euphoria-io/heim/) is the backend and fr
 
 ### How do I use emoji?
 
-Euphoria uses [the twemoji set](https://github.com/twitter/twemoji) as our base, with a few customizations. To make a grinning emoji, you would type `:grinning:`, which would look like :grinning:
+Euphoria uses [the twemoji set](https://github.com/twitter/twemoji) as our base, with a few customizations. To make a grinning emoji, you would type `:grinning:`, which would look like :grinning:. A decent cheatsheet can be found at [emoji-cheat-sheat.com](http://www.emoji-cheat-sheet.com/).
 
 Some additional Euphoria emoji are: `:euphoria:`, `:euphoria!:`, `:bronze:`, `:bronze!?`, and `:bot`.
 
