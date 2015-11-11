@@ -1,12 +1,14 @@
 # Frequently Asked Questions
 
-### What is a world?
+### Is this project open source?
 
-A world is full of many butts
+It is indeed. [Heim](https://github.com/euphoria-io/heim/) is the backend and frontend of euphoria. The backend is a Go server that speaks JSON over WebSockets, persisting data to PostgreSQL. Our web client is built in React/Reflux. Info about our API can be found [here](https://github.com/euphoria-io/heim/blob/master/doc/api.md).
 
-### What is a butt?
+### How do I use emoji?
 
-I am not going to answer that question for you
+Euphoria uses [the twemoji set](https://github.com/twitter/twemoji) as our base, with a few customizations. To make a grinning emoji, you would type `:grinning:`, which would look like :grinning:
+
+Some additional Euphoria emoji are: `:euphoria:`, `:euphoria!:`, `:bronze:`, `:bronze!?`, and `:bot`.
 
 
 
