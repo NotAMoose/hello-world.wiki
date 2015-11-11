@@ -10,7 +10,11 @@ Euphoria uses [the twemoji set](https://github.com/twitter/twemoji) as our base,
 
 A decent cheatsheet can be found at [emoji-cheat-sheat.com](http://www.emoji-cheat-sheet.com/).
 
-Some additional Euphoria emoji are: `:euphoria:`, `:euphoria!:`, `:bronze:`, `:bronze!?`, and `:bot`.
+Some additional Euphoria emoji are: `:euphoria:`, `:euphoria!:`, `:bronze:`, `:bronze!?`, and `:bot:`.
+
+### Can I post pictures here?
+
+
 
 
 
