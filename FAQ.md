@@ -14,7 +14,9 @@ Some additional Euphoria emoji are: `:euphoria:`, `:euphoria!:`, `:bronze:`, `:b
 
 ### Can I post pictures here?
 
+totally! we currently support imgur embedding, though hope to add more options in the future. just upload a picture to [imgur](https://imgur.com), then post the direct link in chat and it will auto-embed. This also works for gifs. 
 
+Protip: hover over gifs to see them animated
 
 
 
