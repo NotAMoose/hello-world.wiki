@@ -14,7 +14,13 @@ Some additional Euphoria emoji are: `:euphoria:`, `:euphoria!:`, `:bronze:`, `:b
 
 Totally! we currently support imgur embedding, though hope to add more options in the future. just upload a picture to [imgur](https://imgur.com), then post the direct link in chat and it will auto-embed. This also works for gifs. 
 
-Protip: hover over gifs to see them animated
+*Protip: hover over gifs to see them animated*
+
+### How does threading work?
+
+The idea is that people can have multiple conversations going on at the same time without trampling one another. It allows for more asynchronous conversation, and means you don't really have to jump in at the right second and yell loudly in order to be heard. 
+
+Threading can be a bit confusing at first, but people generally get the hang of it quickly. When to thread is more of an art than a science, and no one really has a perfect Right™ way to do it just yet, so don't stress too much. Generally speaking though, the rule of thumb is to thread deeper if you need to reply to a specific thing up-thread, or when the conversation diverges. 
 
 
 
