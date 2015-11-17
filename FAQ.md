@@ -12,7 +12,7 @@ Some additional Euphoria emoji are: `:euphoria:`, `:euphoria!:`, `:bronze:`, `:b
 
 ### How do I change my nickname?
 
-Just click on your name in the input bar to change it. if your name is `jane`, you can change it to `jane :eggplant:` and poof, you’re an eggplant. 
+Just click on your name in the input bar to change it. if your name is `jane`, you can change it to `jane :eggplant:` and poof, you’re an eggplant :eggplant:. 
 
 ### Can I post pictures here?
 
@@ -32,6 +32,8 @@ Threading can be a bit confusing at first, but people generally get the hang of 
 
 ### What other rooms exist and how do I find them?
 
-We want to work on making individual rooms awesome first, before we start work on multi-room navigation. For the time being, people hear about other rooms through word-of-mouth. Some popular rooms are [&welcome](https://euphoria.io/room/welcome), [&xkcd](https://euphoria.io/room/xkcd), [&space](https://euphoria.io/room/space), [&queer](https://euphoria.io/room/queer), and [&music](https://euphoria.io/room/music). The &music room has synced youtube music videos, allowing people to listen to music together. 
+We want to work on making individual rooms awesome first, before we start work on multi-room navigation. For the time being, people hear about other rooms through word-of-mouth. 
+
+Some popular rooms are [&welcome](https://euphoria.io/room/welcome), [&xkcd](https://euphoria.io/room/xkcd), [&space](https://euphoria.io/room/space), [&queer](https://euphoria.io/room/queer), and [&music](https://euphoria.io/room/music). The &music room has synced youtube music videos, allowing people to listen to music together. 
 
 
