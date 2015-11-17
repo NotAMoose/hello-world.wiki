@@ -18,7 +18,7 @@ Just click on your name in the input bar to change it. if your name is `jane`, y
 
 Totally! we currently support imgur embedding, though hope to add more options in the future. just upload a picture to [imgur](https://imgur.com), then post the direct link in chat and it will auto-embed. This also works for gifs. 
 
-^(*Protip: hover over gifs to see them animated*)
+*Protip: hover over gifs to see them animated*
 
 ### How does threading work?
 
@@ -29,5 +29,9 @@ To navigate, you can use the arrow keys or click on things you want to reply to.
 Threading can be a bit confusing at first, but people generally get the hang of it quickly. When to thread is more of an art than a science, and no one really has a perfect Right™ way to do it just yet, so don't stress too much. Generally speaking though, the rule of thumb is to thread deeper if you need to reply to a specific thing up-thread, or when the conversation diverges. 
 
 *Protip: tab+enter will open a new pane for the thread you are currently in. This is handy if there is an active thread you want to follow that has scrolled off-screen from the main conversation*
+
+### What other rooms exist and how do I find them?
+
+We want to work on making individual rooms awesome first, before we start work on multi-room navigation. For the time being, people hear about other rooms through word-of-mouth. Some popular rooms are [&welcome](https://euphoria.io/room/welcome), [&xkcd](https://euphoria.io/room/xkcd), [&space](https://euphoria.io/room/space), [&queer](https://euphoria.io/room/queer), and [&music](https://euphoria.io/room/music). The &music room has synced youtube music videos, allowing people to listen to music together. 
 
 
