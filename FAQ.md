@@ -1,26 +1,22 @@
 # Frequently Asked Questions
 
-### Is this project open source?
-
-It is indeed. [Heim](https://github.com/euphoria-io/heim/) is the backend and frontend of euphoria. The backend is a Go server that speaks JSON over WebSockets, persisting data to PostgreSQL. Our web client is built in React/Reflux. Info about our API can be found [here](https://github.com/euphoria-io/heim/blob/master/doc/api.md).
-
 ### How do I use emoji?
 
 Euphoria uses [the twemoji set](http://twitter.github.io/twemoji/preview.html) as our base, with a few customizations. To make a grinning emoji, you would type `:grinning:`, which would look like :grinning:.
 
-Some additional Euphoria emoji are: `:euphoria:`, `:euphoria!:`, `:bronze:`, `:bronze!?`, and `:bot:`.
+Some additional Euphoria-specific emoji are: `:euphoria:`, `:euphoria!:`, `:bronze:`, `:bronze!?`, and `:bot:`.
 
 ### How do I change my nickname?
 
 Just click on your name in the input bar to change it. if your name is `jane`, you can change it to `jane :eggplant:` and poof, you’re an eggplant :eggplant:. 
 
-Protip: to autocomplete nicknames of people you are talking to, type part of their name and hit the `tab` button. For instance, if I wanted to autocomplete Neon :balloon:'s name, I could start typing "neo", hit the tab key, and it would autocomplete the full name.
+>Protip: to autocomplete nicknames of people you are talking to, type part of their name and hit the `tab` button. For instance, if I wanted to autocomplete Neon :balloon:'s name, I could start typing "neo", hit the tab key, and it would autocomplete the full name.
 
 ### Can I post pictures here?
 
-Totally! we currently support imgur embedding, though hope to add more options in the future. just upload a picture to [imgur](https://imgur.com), then post the direct link in chat and it will auto-embed. This also works for gifs. 
+Totally! we currently support imgur embedding, though we hope to add more options in the future. Just upload a picture to [imgur](https://imgur.com), then post the direct link in chat and it will auto-embed. This also works for gifs. 
 
-Protip: hover over gifs to see them animated
+>Protip: hover over gifs to see them animated
 
 ### How does threading work?
 
@@ -37,5 +33,9 @@ Protip: tab+enter will open a new pane for the thread you are currently in. This
 We want to work on making individual rooms awesome first, before we start work on multi-room navigation. For the time being, people hear about other rooms through word-of-mouth. 
 
 Some popular rooms are [&welcome](https://euphoria.io/room/welcome), [&xkcd](https://euphoria.io/room/xkcd), [&space](https://euphoria.io/room/space), [&queer](https://euphoria.io/room/queer), and [&music](https://euphoria.io/room/music). The &music room has synced youtube music videos, allowing people to listen to music together. 
+
+### Is this project open source?
+
+It is indeed. [Heim](https://github.com/euphoria-io/heim/) is the backend and frontend of euphoria. The backend is a Go server that speaks JSON over WebSockets, persisting data to PostgreSQL. Our web client is built in React/Reflux. Info about our API can be found [here](https://github.com/euphoria-io/heim/blob/master/doc/api.md).
 
 
