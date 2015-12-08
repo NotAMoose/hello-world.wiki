@@ -36,9 +36,21 @@ Some popular rooms are [&welcome](https://euphoria.io/room/welcome), [&xkcd](htt
 
 ### What is the left sidebar and how do I find it?
 
-`fill this section in`
+The left sidebar is in **active development** and will change. Its not perfect, but contains some useful site features. 
+
+To access the sidebar, click the button in the upper left, beside the room name. 
 
 ![left sidebar](http://i.imgur.com/04qqYxM.png)
+
+At the top of the bar, you'll find the option to create an account or sign into your account. If you are already signed in, it will be reflected there. Below this is the "conversations" section, which informs you when there has been activity in older threads. You can click them to view more details in a pop-out, and it also gives you the option to open that thread in a new pane. This can be super handy if there is an active thread you want to keep an eye on, but it has scrolled off the main page. 
+
+![notifications pane](http://i.imgur.com/fzXnPqf.png)
+
+At the bottom is the notifications section. You can control your desktop notifications- pausing them, getting no desktop notifications, getting notifications only when you are @mentioned, notifications for both @mentions and replies, or notifications for any new messages to the room. 
+
+Below the desktop notification menu, `fill in this part`
+
+
 
 ### Is this project open source?
 
