@@ -38,4 +38,8 @@ Some popular rooms are [&welcome](https://euphoria.io/room/welcome), [&xkcd](htt
 
 It is indeed. [Heim](https://github.com/euphoria-io/heim/) is the backend and frontend of euphoria. The backend is a Go server that speaks JSON over WebSockets, persisting data to PostgreSQL. Our web client is built in React/Reflux. Info about our API can be found [here](https://github.com/euphoria-io/heim/blob/master/doc/api.md).
 
+### What do I do if someone is being a jerk?
 
+If you believe someone is violating Euphoria's [site-wide rules](https://euphoria.io/about/conduct), please [send us an email](mailto:help@euphoria.io) or ping us in [&townhall](https://euphoria.io/room/townhall). We are also open to advising about how to deal with a conflict that may not be rule breaking. Feel free to message us!
+
+Room hosts are also available to help resolve conflicts, and may be more familiar with the particulars than staff would be. If you are unsure who the room hosts are, you can ask us in [&townhall](https://euphoria.io/room/townhall).
