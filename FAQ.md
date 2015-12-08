@@ -14,6 +14,8 @@ Some additional Euphoria emoji are: `:euphoria:`, `:euphoria!:`, `:bronze:`, `:b
 
 Just click on your name in the input bar to change it. if your name is `jane`, you can change it to `jane :eggplant:` and poof, you’re an eggplant :eggplant:. 
 
+Protip: to autocomplete nicknames of people you are talking to, type part of their name and hit the `tab` button. For instance, if I wanted to autocomplete Neon :balloon:'s name, I could start typing "neo", hit the tab key, and it would autocomplete the full name.
+
 ### Can I post pictures here?
 
 Totally! we currently support imgur embedding, though hope to add more options in the future. just upload a picture to [imgur](https://imgur.com), then post the direct link in chat and it will auto-embed. This also works for gifs. 
