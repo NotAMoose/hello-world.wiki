@@ -34,6 +34,10 @@ We want to work on making individual rooms awesome first, before we start work o
 
 Some popular rooms are [&welcome](https://euphoria.io/room/welcome), [&xkcd](https://euphoria.io/room/xkcd), [&space](https://euphoria.io/room/space), [&queer](https://euphoria.io/room/queer), and [&music](https://euphoria.io/room/music). The &music room has synced youtube music videos, allowing people to listen to music together. 
 
+### What is the left sidebar and how do I find it?
+
+`fill this section in`
+
 ### Is this project open source?
 
 It is indeed. [Heim](https://github.com/euphoria-io/heim/) is the backend and frontend of euphoria. The backend is a Go server that speaks JSON over WebSockets, persisting data to PostgreSQL. Our web client is built in React/Reflux. Info about our API can be found [here](https://github.com/euphoria-io/heim/blob/master/doc/api.md).
