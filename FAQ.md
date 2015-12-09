@@ -48,9 +48,7 @@ At the top of the bar, you'll find the option to create an account or sign into 
 
 At the bottom is the notifications section. You can control your desktop notifications- pausing them, getting no desktop notifications, getting notifications only when you are @mentioned, notifications for both @mentions and replies, or notifications for any new messages to the room. 
 
-Below the desktop notification menu, `fill in this part`
-
-
+Below the desktop notification menu is the section that notifies you of new messages to the room.
 
 ### Is this project open source?
 
