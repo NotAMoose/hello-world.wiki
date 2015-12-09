@@ -1,0 +1,1 @@
+* [How do I use emoji?](https://github.com/NotAMoose/hello-world/wiki/FAQ#how-do-i-use-emoji)
