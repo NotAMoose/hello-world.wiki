@@ -50,6 +50,11 @@ At the bottom is the notifications section. You can control your desktop notific
 
 Below the desktop notification menu is the section that notifies you of new messages to the room.
 
+### What is a room host?
+
+`fill in this section`
+`link to hosting wiki page`
+
 ### Is this project open source?
 
 It is indeed. [Heim](https://github.com/euphoria-io/heim/) is the backend and frontend of euphoria. The backend is a Go server that speaks JSON over WebSockets, persisting data to PostgreSQL. Our web client is built in React/Reflux. Info about our API can be found [here](https://github.com/euphoria-io/heim/blob/master/doc/api.md).
